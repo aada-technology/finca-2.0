@@ -1,10 +1,71 @@
-import React from 'react';
+import React from "react";
+import { Link } from "react-router-dom";
+
 
 export default function Register() {
   return (
-    <div className="min-h-screen">
-      <h1 className="text-4xl font-bold">Register</h1>
-      <p>Create a new account</p>
+    <div className="min-h-screen bg-linear-to-b from-gray-100 via-green-100 to-green-700 ">
+
+      {/* Header Section */}
+      <header className="px-6 py-8 w-full">
+        <h1 className="text-2xl font-bold text-black">FINCA</h1>
+      </header>
+      <h1 className="text-4xl font-bold text-center mb-14">Register</h1>
+
+      <div className="flex justify-center cursor-pointer ">
+
+        {/* Form Section */}
+        <form className="w-full max-w-md flex flex-col gap-6">
+
+          <div className="flex flex-col gap-2">
+            <label className="font-semibold ml-1">First Name</label>
+            <input type="text" className="w-full h-12 rounded-2xl bg-white shadow-lg shadow-[#194e20] px-4 focus:outline-none focus:ring-2 focus:ring-green-800 transition" />
+          </div>
+
+          <div className="flex flex-col gap-2">
+            <label className="font-semibold ml-1">Last Name</label>
+            <input type="text" className="w-full h-12 rounded-2xl bg-white shadow-lg shadow-[#194e20] px-4 focus:outline-none focus:ring-2 focus:ring-green-800 transition"/>
+          </div>
+
+          <div className="flex flex-col gap-2">
+            <label className="font-semibold ml-1">Email</label>
+            <input type="email" className="w-full h-12 rounded-2xl bg-white shadow-lg shadow-[#194e20] px-4 focus:outline-none focus:ring-2 focus:ring-green-800 transition" />
+          </div>
+
+          <div className="flex flex-col gap-2">
+            <label className="font-semibold ml-1">Password</label>
+            <input type="password" className="w-full h-12 rounded-2xl bg-white shadow-lg shadow-[#194e20] px-4 focus:outline-none focus:ring-2 focus:ring-green-800 transition"/>
+          </div>
+
+          <div className="flex flex-col gap-2">
+            <label className="font-semibold ml-1">Confirm Password</label>
+            <input type="password" className="w-full h-12 rounded-2xl bg-white shadow-lg shadow-[#194e20] px-4 focus:outline-none focus:ring-2 focus:ring-green-800 transition" />
+          </div>
+
+          {/* Register Button */}
+          <button type="submit" className="mt-8 self-center bg-black text-white px-10 py-4 rounded-full flex items-center gap-12 hover:bg-[#194e20] transition shadow-xl"
+          >
+            <span className="font-bold text-lg">Register</span>
+            <span className="text-xl">→</span>
+          </button>
+        </form>
+      </div>
+
+      {/* Footer Links */}
+      <div className="mt-10 mb-4 text-white text-center">
+        <p className="mb-8">
+          Already have an account?{" "}
+          <Link to="/login" className="underline hover:text-black hover:font-extrabold hover:no-underline cursor-pointer font-medium ml-2">
+            Login here
+          </Link>
+        </p>
+      </div>
+      {/* Footer-main*/}
+      <footer className="px-6 py-6 text-center">
+        <p className="text-white text-sm">
+          Copyright © 2025 AADA. All rights reserved.
+        </p>
+      </footer>
     </div>
   );
 }
