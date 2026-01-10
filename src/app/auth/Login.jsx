@@ -3,16 +3,23 @@ import { Link } from "react-router-dom";
 
 export default function Login() {
   return (
-    <div className="min-h-screen bg-linear-to-b from-gray-100 via-green-100 to-green-700 ">
+    <div className="min-h-screen flex flex-col justify-between bg-linear-to-b from-gray-100 via-green-100 to-green-700 ">
+
+      {/*content wrapper */}
+      <div className="w-full">
+
       {/* Header Section */}
       <header className="px-6 py-8 w-full">
         <h1 className="text-2xl font-bold text-black">FINCA</h1>
       </header>
-      <h1 className="text-4xl font-bold text-center mb-14">Login</h1>
 
-      <div className="flex justify-center cursor-pointer ">
+      <h1 className="text-3xl md:text-4xl  font-bold text-center mb-8 md:mb-14">Login</h1>
+
+      <div className="flex justify-center px-6 ">
+
         {/* Form Section */}
-        <form className="w-full max-w-md flex flex-col gap-6">
+        <form className="w-full max-w-md flex flex-col gap-4 md:gap-6">
+
           {/* Email Field */}
           <div className="flex flex-col gap-2">
             <label className="font-semibold ml-1">Email</label>
@@ -33,7 +40,7 @@ export default function Login() {
             </div>
             <input
               type="password"
-              className="w-full h-14 rounded-full bg-white shadow-lg shadow-[#194e20] px-6 focus:outline-none focus:ring-2 focus:ring-green-900 transition"
+              className="w-full h-12 rounded-2xl bg-white shadow-lg shadow-[#194e20] px-4 focus:outline-none focus:ring-2 focus:ring-green-800 transition"
             />
           </div>
 
@@ -57,9 +64,11 @@ export default function Login() {
           </Link>
         </p>
       </div>
-      {/* Footer-main*/}
+      </div>
+
+      {/* Footer-copyright*/}
       <footer className="px-6 py-6 text-center">
-        <p className="text-white text-sm">
+        <p className="text-white opacity-80 text-sm">
           Copyright © 2025 AADA. All rights reserved.
         </p>
       </footer>
