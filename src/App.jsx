@@ -47,6 +47,11 @@ function App() {
                   </ProtectedRoute>
                 }
               />
+              
+              {/**login/reg dont't have an account link path */}
+              <Route path="/login" element={<Login />} />
+              <Route path="/register" element={<Register />} />
+              
               <Route path="*" element={<ErrorPage />} />
             </Routes>
           </main>
