@@ -1,11 +1,64 @@
-import React from 'react';
+import React from "react";
+import { RiHomeLine } from "react-icons/ri";
 
 export default function MessageSuccess() {
   return (
-    <div className="min-h-screen">
-      <h1 className="text-4xl font-bold">Message Sent</h1>
-      <p>Your message has been sent successfully!</p>
+    <div className="min-h-screen bg-linear-to-b from-gray-100 via-green-100 to-green-700 ">
+       {/* Main content area */}
+      <main className="flex flex-col items-center mx-6 md:mx-auto">
+        <div className="relative bg-black size-25 rounded-full mt-16 mb-6">
+          <p className=" absolute -top-8 left-8 text-8xl">🎉</p>
+        </div>
+        <div className="text-center mt-8 mb-16">
+          <p>Message sent!</p>
+          <p className="mt-4 text-lg">
+           <span className="">
+             Thank you for reaching out! We've received your message
+            <br className="hidden md:block" /> and our team will get back to you
+            within 24 hours.
+           </span>
+          </p>
+        </div>
+
+        {/* Message summary card */}
+        <div className="bg-white rounded-2xl mt-4 mb-6 flex flex-col gap-4 px-4 py-6">
+          <div>
+            <h3 className="font-bold">Refrence Number</h3>
+            <p>#21FNDFLFE</p>
+          </div>
+
+          {/* Submission date */}
+          <div>
+            <h3 className="font-bold">Date</h3>
+            <p>12/06/2025</p>
+          </div>
+          <div>
+            <h3 className="font-bold">Expected Response</h3>
+            <p>Within 24hours</p>
+          </div>
+          <div>
+            <p>
+              A confirmation email has been sent to your email{" "}
+              <br className="hidden md:block" />
+              address with all the details.
+            </p>
+          </div>
+        </div>
+        {/* Back To Home Button */}
+        <div className="mt-8">
+          <button className="flex gap-2 text-white bg-black px-6 text-md items-center font-bold py-2 rounded-3xl mb-8">
+            <RiHomeLine className="font-bold" size={15} />{" "}
+            <span>Back To Home</span>
+          </button>
+        </div>
+      </main>
+
+      {/* Footer */}
+      <footer className="text-center">
+        <p className="text-white text-sm py-4">
+          Copyright © 2025 AADA. All rights reserved.
+        </p>
+      </footer>
     </div>
   );
 }
-
