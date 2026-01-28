@@ -60,7 +60,7 @@ export default function ErrorPage() {
       </div>
 
       {/* Copyright Footer */}
-      <footer className="px-6 py-8 text-center">
+      <footer className="px-6 py-6 text-center">
         <p className="text-white opacity-80 text-sm">
           Copyright © 2025 AADA. All rights reserved.
         </p>

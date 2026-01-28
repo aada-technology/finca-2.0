@@ -25,9 +25,9 @@ function AnimatedRoutes() {
   const location = useLocation();
 
   return (
-    /* mode="wait" ensures the old page fades out completely before the new one slides in */
+    
     <AnimatePresence mode="wait">
-      {/* Critical: You MUST pass location and a unique key to Routes for animations to trigger */}
+      {/*  pass location  for animations to trigger */}
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
         <Route path="/get-started" element={<GetStarted />} />
@@ -62,7 +62,7 @@ function App() {
         <div className="min-h-screen flex flex-col bg-white">
           <Navbar />
           <main className="flex-grow">
-            {/* 2. Call the animated component here */}
+            
             <AnimatedRoutes />
           </main>
           <Footer />
