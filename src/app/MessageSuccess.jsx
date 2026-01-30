@@ -54,7 +54,7 @@ export default function MessageSuccess() {
       </main>
 
       {/* Footer */}
-      <footer className="text-center">
+      <footer className="text-center mt-auto pb-8 text-white text-sm">
         <p className="text-white text-sm py-4">
           Copyright © 2025 AADA. All rights reserved.
         </p>

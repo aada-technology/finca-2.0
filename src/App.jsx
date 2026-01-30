@@ -19,6 +19,7 @@ import UnderReview from './app/auth/UnderReview';
 import Approved from './app/auth/Approved';
 import Dashboard from './app/dashboard/Dashboard';
 import ErrorPage from './app/ErrorPage';
+import OrderDetails from './app/OrderDetails';
 
 function App() {
   console.log('App component rendering');
@@ -39,6 +40,9 @@ function App() {
               <Route path="/auth/register" element={<Register />} />
               <Route path="/auth/under-review" element={<UnderReview />} />
               <Route path="/auth/approved" element={<Approved />} />
+              <Route path="/order/details" element={<OrderDetails/>} />
+
+
               <Route
                 path="/dashboard"
                 element={ 
