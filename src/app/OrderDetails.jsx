@@ -21,7 +21,7 @@ export default function OrderDetails() {
           <div className="p-8 pb-6">
             <button
               className="flex items-center gap-2 text-gray-800 font-medium hover:gap-3 transition-all"
-              onClick={() => navigate("/")}
+              onClick={() => navigate("/dashboard")}
             >
               <ArrowLeft size={20} />
               <span className="text-lg">Back</span>
