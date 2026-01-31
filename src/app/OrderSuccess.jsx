@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Home } from 'lucide-react';
 
-// Animation variants (keeping your existing ones)
+// Animate variance
 const containerVariants = {
   initial: { opacity: 0, scale: 0.9 },
   animate: { 
@@ -47,7 +47,7 @@ export default function OrderSuccess({ orderData }) {
           initial={{ scale: 0 }}
           animate={{ scale: 1, rotate: [0, 10, -10, 0] }}
           transition={{ type: "spring", stiffness: 260, damping: 20 }}
-          className="size-32 bg-black rounded-full flex items-center justify-center mb-6 shadow-2xl relative"
+          className="relative w-25 h-25 bg-black rounded-full flex items-center justify-center mb-16 shadow-2xl"
         >
           <span className="text-6xl">🎉</span>
           <div className="absolute -top-2 -right-2 text-2xl animate-pulse">✨</div>

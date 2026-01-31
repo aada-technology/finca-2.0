@@ -5,11 +5,11 @@ import { motion } from "framer-motion";
 export default function Approved() {
   return (
     <motion.div
-      // Animation on Enter
+      
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
 
-      // Animation on Leave
+      
       exit={{ opacity: 0, scale: 0.9 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
       className=" min-h-screen flex flex-col justify-between bg-linear-to-b from-gray-100 via-green-100 to-green-700">
@@ -23,7 +23,7 @@ export default function Approved() {
 
         <main className="flex flex-col items-center justify-center mt-10 px-6">
           
-          {/* Animated Celebration Icon */}
+          {/* Celebration Icon */}
           <motion.di
             initial={{ scale: 0 }}
             animate={{ scale: 1, rotate: [0, 10, -10, 0] }}
