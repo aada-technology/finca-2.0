@@ -39,12 +39,8 @@ function App() {
               <Route path="/auth/register" element={<Register />} />
               <Route path="/auth/under-review" element={<UnderReview />} />
               <Route path="/auth/approved" element={<Approved />} />
-              <Route
-                path="/dashboard"
-                element={ 
-                    <Dashboard/> 
-                }
-              />
+              <Route path="/dashboard" element={ <Dashboard/> }/>
+
               
               {/**login/reg dont't have an account link path */}
               <Route path="/login" element={<Login />} />
