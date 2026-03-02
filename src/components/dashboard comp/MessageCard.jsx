@@ -5,7 +5,7 @@ export default function MessageCard({ email, message, date }) {
   return (
     <div className="mt-10 shadow-2xl rounded-3xl px-6 py-4 mx-2">
       <div className="flex gap-4 mb-4">
-        <div className="bg-gray-200 shadow-xl size-16 rounded-full"></div>
+        <div className="bg-gray-200 shadow-xl size-10 rounded-full"></div>
         <div>
           <p className="font-bold">{email}</p>
           <p className="text-gray-600">{message}</p>

@@ -181,7 +181,7 @@ export default function OrderForm() {
           </div>
         </div>
         {/* Footer */}
-        <footer className="text-center mt-auto pb-8 text-white text-sm">
+        <footer className="px-6 py-6 text-center">
           <p className="text-white text-sm">
             Copyright © 2025 AADA. All rights reserved.
           </p>

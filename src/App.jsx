@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
-import ProtectedRoute from './components/ProtectedRoute';
+// import ProtectedRoute from './components/ProtectedRoute';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 
@@ -28,7 +28,7 @@ function App() {
       <Router>
         <div className="min-h-screen flex flex-col bg-white">
           <Navbar />
-          <main className="flex-grow">
+          <main className="">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/get-started" element={<GetStarted />} />
