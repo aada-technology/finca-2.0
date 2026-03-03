@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
-import ProtectedRoute from './components/ProtectedRoute';
+// import ProtectedRoute from './components/ProtectedRoute';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 
@@ -19,6 +19,7 @@ import UnderReview from './app/auth/UnderReview';
 import Approved from './app/auth/Approved';
 import Dashboard from './app/dashboard/Dashboard';
 import ErrorPage from './app/ErrorPage';
+import OrderDetails from './app/OrderDetails';
 
 function App() {
   console.log('App component rendering');
@@ -27,7 +28,7 @@ function App() {
       <Router>
         <div className="min-h-screen flex flex-col bg-white">
           <Navbar />
-          <main className="flex-grow">
+          <main className="">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/get-started" element={<GetStarted />} />
@@ -39,8 +40,15 @@ function App() {
               <Route path="/auth/register" element={<Register />} />
               <Route path="/auth/under-review" element={<UnderReview />} />
               <Route path="/auth/approved" element={<Approved />} />
-              <Route path="/dashboard" element={ <Dashboard/> }/>
+              <Route path="/order/details" element={<OrderDetails/>} />
 
+
+              <Route
+                path="/dashboard"
+                element={ 
+                    <Dashboard/> 
+                }
+              />
               
               {/**login/reg dont't have an account link path */}
               <Route path="/login" element={<Login />} />
