@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+/* postcss-calc in CRA's css-minimizer does not accept `infinity`; use a large px radius instead */
+@theme {
+  --radius-full: 9999px;
+}
 
 @source "./**/*.{js,jsx,ts,tsx}";
 @source "../public/index.html";
