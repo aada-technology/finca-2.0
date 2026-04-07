@@ -1,6 +1,6 @@
 import React from "react";
+import { motion } from "framer-motion";
 import { RiHomeLine } from "react-icons/ri";
-import { motion } from "motion/react";
 
 export default function MessageSuccess() {
   return (

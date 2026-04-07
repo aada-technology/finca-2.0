@@ -10,22 +10,6 @@ export default function Dashboard() {
   const [isFilterOpen, setIsFilterOpen] = useState(false);
   const [filters, setFilters] = useState([]);
 
-  const messages = [
-    {
-      email: "aada.technology@gmail.com",
-      message: "Hi, I would like to find out what ...",
-      date: "06/12/2025",
-    },
-  ];
-
-  const orders = [
-    {
-      orderId: "#21FNDFLFE",
-      items: "2kg Avocado, ...",
-      date: "06/12/2025",
-    },
-  ];
-
   return (
     <motion.div
       className="min-h-screen bg-gradient-to-b from-gray-100 via-green-100 to-green-700 flex flex-col"

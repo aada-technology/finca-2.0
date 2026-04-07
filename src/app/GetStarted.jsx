@@ -44,7 +44,11 @@ export default function FarmHelpPage() {
               Browse our fresh selection and place an order for delivery or pickup
             </p>
             
-            <button className="flex items-center gap-2 text-gray-900 font-semibold hover:gap-3 transition-all">
+            <button
+              type="button"
+              className="flex items-center gap-2 text-gray-900 font-semibold hover:gap-3 transition-all"
+              onClick={() => navigate("/order")}
+            >
               <span className="text-base">Start Order</span>
               <ArrowRight size={20} />
             </button>
@@ -63,7 +67,11 @@ export default function FarmHelpPage() {
               Browse our fresh selection and place an order for delivery or pickup
             </p>
             
-            <button className="flex items-center gap-2 text-gray-900 font-semibold hover:gap-3 transition-all">
+            <button
+              type="button"
+              className="flex items-center gap-2 text-gray-900 font-semibold hover:gap-3 transition-all"
+              onClick={() => navigate("/contact")}
+            >
               <span className="text-base">Send Message</span>
               <ArrowRight size={20} />
             </button>
